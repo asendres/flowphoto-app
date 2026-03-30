@@ -1,0 +1,22 @@
+name = "flowphoto-app"
+type = "javascript"
+account_id = ""
+workers_dev = true
+route = ""
+zone_id = ""
+
+[env.production]
+name = "flowphoto-app-prod"
+routes = [
+  { pattern = "flowphoto.example.com/*", zone_name = "example.com" }
+]
+
+[build]
+command = "pnpm build"
+cwd = "./"
+watch_paths = ["client/src/**/*.tsx", "client/src/**/*.ts"]
+
+[build.upload]
+format = "service-worker"
+
+[triggers.crons]

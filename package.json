@@ -1,0 +1,29 @@
+{
+  "name": "flowphoto-optimizado",
+  "version": "1.0.0",
+  "description": "FlowPhoto - Sistema de Gestão de Referências com Compressão de Imagens e Proteção DevTools",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create flowphoto",
+    "db:execute": "wrangler d1 execute flowphoto --file=schema.sql",
+    "db:backup": "wrangler d1 backup flowphoto",
+    "pages:deploy": "wrangler pages deploy ."
+  },
+  "keywords": [
+    "flowphoto",
+    "kanban",
+    "cloudflare",
+    "d1",
+    "image-compression",
+    "devtools-protection"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "dependencies": {}
+}
